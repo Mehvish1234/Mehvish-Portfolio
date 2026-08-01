@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase E-Commerce System | Mehvish Shaikh</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-hero {
+            padding-top: 8rem;
+            padding-bottom: 4rem;
+            text-align: center;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--cyan);
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: transform 0.3s ease;
+        }
+        .back-link:hover {
+            transform: translateX(-5px);
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+        }
+        .tech-stack {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        .tech-stack span {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--glass-border);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: #fff;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .feature-card h3 {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            color: var(--cyan);
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+        .feature-card ul {
+            list-style: none;
+        }
+        .feature-card li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+        .feature-card li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: var(--violet);
+            font-size: 1.2rem;
+            line-height: 1;
+        }
+        .highlight-box {
+            border: 1px solid var(--pink);
+            background: rgba(255, 0, 127, 0.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <div class="blob blob-cyan"></div>
+    <div class="blob blob-violet"></div>
+    <div class="blob blob-pink"></div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Mehvish <span>Shaikh</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Project Hero -->
+        <section class="project-hero">
+            <a href="index.html" class="back-link">← Back to Portfolio</a>
+            <h1 class="giant-heading">ShopEase <br><span class="text-gradient">E-Commerce System</span></h1>
+            <p class="hero-description mx-auto" style="margin: 0 auto;">
+                A high-performance full-stack e-commerce platform featuring an ERP-style admin panel, persistent cart architecture, and robust automated reporting.
+            </p>
+            <div class="tech-stack">
+                <span>Core PHP 7.4+</span>
+                <span>MySQL (PDO)</span>
+                <span>Bootstrap 5</span>
+                <span>TCPDF</span>
+                <span>PHPMailer</span>
+                <span>REST APIs</span>
+            </div>
+        </section>
+
+        <!-- Project Overview -->
+        <section style="padding: 2rem 0;">
+            <div class="glass-card">
+                <h2 style="color: var(--violet); margin-bottom: 1rem; font-size: 2rem;">📋 Project Overview</h2>
+                <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                    ShopEase is a comprehensive digital storefront designed with dual functionality: a sleek, glassmorphic customer-facing web app and a highly secure, data-rich ERP admin panel. It handles everything from complex inventory management to automated marketing (coupons), real-time email notifications, and professional PDF report generation.
+                </p>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 1rem;">
+                    <div style="background: rgba(231, 74, 59, 0.05); border-left: 4px solid var(--danger); padding: 1.5rem; border-radius: 0 10px 10px 0;">
+                        <h4 style="color: var(--danger); margin-bottom: 0.8rem; font-size: 1.2rem;">🔴 The Problem</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Businesses struggle to manage inventory, track orders, and provide a seamless shopping experience without relying on fragmented, expensive third-party tools that lose customer data.</p>
+                    </div>
+                    <div style="background: rgba(28, 200, 138, 0.05); border-left: 4px solid var(--success); padding: 1.5rem; border-radius: 0 10px 10px 0;">
+                        <h4 style="color: var(--success); margin-bottom: 0.8rem; font-size: 1.2rem;">🟢 The Solution</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Developed a custom full-stack e-commerce solution featuring a database-backed persistent cart for users, and a comprehensive ERP-style admin panel for automated inventory alerts, TCPDF reporting, and SMTP email notifications.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advanced Features (Recruiter Highlight) -->
+        <section style="padding: 2rem 0;">
+            <div class="glass-card highlight-box">
+                <h2 style="color: var(--pink); margin-bottom: 1rem; font-size: 2rem;">🚀 Advanced Integrations & Architecture</h2>
+                <p style="color: var(--text-secondary); font-size: 1.05rem; margin-bottom: 1.5rem;">
+                    The system implements complex, real-world business logic and third-party integrations critical for production-ready applications.
+                </p>
+                <ul class="highlights">
+                    <li><strong>Database-Backed Persistent Cart:</strong> Engineered a robust cart system that survives logouts, syncs seamlessly across multiple devices, and merges guest carts upon login.</li>
+                    <li><strong>Dynamic PDF Export (TCPDF):</strong> Integrated TCPDF to instantly generate highly-formatted, professional PDF reports for Inventory, Category tracking, and Sales metrics.</li>
+                    <li><strong>Automated SMTP Mailing:</strong> Utilizes PHPMailer + Gmail SMTP to fire event-driven transactional emails for Order Confirmations, Payment Success, Shipping, and Delivery updates.</li>
+                    <li><strong>Security First:</strong> Hardened backend using strict PDO prepared statements against SQL injection, CSRF token protection, and secure bcrypt password hashing.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Core Features Split -->
+        <section style="padding: 2rem 0 6rem;">
+            <h2 class="section-title text-center" style="margin-bottom: 3rem;">System <span>Features</span></h2>
+            <div class="feature-grid">
+                
+                <!-- ERP Admin Panel -->
+                <div class="feature-card glass-card">
+                    <h3>👨‍💻 ERP Admin Panel</h3>
+                    <ul>
+                        <li><strong>Inventory & Stock:</strong> Real-time inventory tracking with automated low-stock alerts.</li>
+                        <li><strong>Order Management:</strong> Comprehensive pipeline to update order statuses from processing to dispatched to delivered.</li>
+                        <li><strong>Marketing Engine:</strong> Create and manage dynamic promotional banners and a smart coupon auto-application system.</li>
+                        <li><strong>Data Analytics:</strong> Visual dashboard with sales statistics and downloadable business reports.</li>
+                    </ul>
+                </div>
+
+                <!-- Customer Storefront -->
+                <div class="feature-card glass-card">
+                    <h3>🛍️ Customer Storefront</h3>
+                    <ul>
+                        <li><strong>Modern UI/UX:</strong> Sleek glassmorphism design built on Bootstrap 5, fully responsive for mobile devices.</li>
+                        <li><strong>Dynamic Display:</strong> Real-time product rendering from the database with featured categories and multiple images per product.</li>
+                        <li><strong>Smart Checkout:</strong> Auto-applying smart coupons and automatic calculation of dynamic shipping costs (e.g., Free above ₹1,000) and 18% GST.</li>
+                        <li><strong>Account Portal:</strong> Secure user authentication, profile management, and detailed order history tracking.</li>
+                    </ul>
+                </div>
+
+                <!-- Localization -->
+                <div class="feature-card glass-card">
+                    <h3>🌍 Localization & Config</h3>
+                    <ul>
+                        <li><strong>Market Configuration:</strong> Specifically configured for the Indian market with Asia/Kolkata (IST) timezone handling.</li>
+                        <li><strong>Currency Formatting:</strong> Automatic formatting of the Indian Rupee (₹) and INR code natively throughout the app.</li>
+                        <li><strong>Tax Engine:</strong> Configurable 18% Goods and Services Tax (GST) applied directly to checkout totals.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mehvish Shaikh. Built with pure code & neon dreams.</p>
+    </footer>
+
+    <!-- Floating Connect Icon -->
+    <a href="https://www.linkedin.com/in/mehvish-shaikh-8a0571281/" target="_blank" class="floating-connect" title="Let's Connect on LinkedIn">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+        </svg>
+        <span class="connect-text">Let's Connect!</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

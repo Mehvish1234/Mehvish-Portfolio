@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Solar Intelligence Platform | Mehvish Shaikh</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-hero {
+            padding-top: 8rem;
+            padding-bottom: 4rem;
+            text-align: center;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--cyan);
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: transform 0.3s ease;
+        }
+        .back-link:hover {
+            transform: translateX(-5px);
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+        }
+        .tech-stack {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        .tech-stack span {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--glass-border);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: #fff;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .feature-card h3 {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            color: var(--cyan);
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+        .feature-card ul {
+            list-style: none;
+        }
+        .feature-card li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+        .feature-card li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: var(--violet);
+            font-size: 1.2rem;
+            line-height: 1;
+        }
+        .highlight-box {
+            border: 1px solid var(--pink);
+            background: rgba(255, 0, 127, 0.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <div class="blob blob-cyan"></div>
+    <div class="blob blob-violet"></div>
+    <div class="blob blob-pink"></div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Mehvish <span>Shaikh</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Project Hero -->
+        <section class="project-hero">
+            <a href="index.html" class="back-link">← Back to Portfolio</a>
+            <h1 class="giant-heading">AI-Powered Solar Intelligence <br><span class="text-gradient">Platform</span></h1>
+            <p class="hero-description mx-auto" style="margin: 0 auto;">
+                A Solar Intelligence as a Service (SIaaS) platform designed for smarter solar planning, capacity estimation, and project feasibility assessment.
+            </p>
+            <div class="tech-stack">
+                <span>Python</span>
+                <span>YOLOv8</span>
+                <span>PyTorch</span>
+                <span>Flask</span>
+                <span>FastAPI</span>
+                <span>Streamlit</span>
+                <span>Satellite/GIS Data</span>
+            </div>
+        </section>
+
+        <!-- Project Overview -->
+        <section style="padding: 2rem 0;">
+            <div class="glass-card">
+                <h2 style="color: var(--violet); margin-bottom: 1rem; font-size: 2rem;">📋 Project Overview</h2>
+                <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                    SolarX is an AI-driven platform that accelerates India's clean energy transition by supporting governments, EPC companies, and industrial planning. It identifies high-potential rooftops and solar hotspots, estimates solar capacity, and generates implementation-ready reports.
+                </p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 1rem;">
+                    <div style="background: rgba(231, 74, 59, 0.05); border-left: 4px solid var(--danger); padding: 1.5rem; border-radius: 0 10px 10px 0;">
+                        <h4 style="color: var(--danger); margin-bottom: 0.8rem; font-size: 1.2rem;">🔴 The Problem</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Large-scale solar planning across public buildings is complex. Manual surveys and fragmented geospatial datasets slow down site identification, while lengthy feasibility assessments increase project timelines and costs.</p>
+                    </div>
+                    <div style="background: rgba(28, 200, 138, 0.05); border-left: 4px solid var(--success); padding: 1.5rem; border-radius: 0 10px 10px 0;">
+                        <h4 style="color: var(--success); margin-bottom: 0.8rem; font-size: 1.2rem;">🟢 The Solution</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">An AI-powered platform that analyzes satellite imagery and GIS layers to automate site discovery, predict capacity and ROI, and provide a unified screening tool for solar opportunities.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI & Automation (Recruiter Highlight) -->
+        <section style="padding: 2rem 0;">
+            <div class="glass-card highlight-box">
+                <h2 style="color: var(--pink); margin-bottom: 1rem; font-size: 2rem;">🤖 AI & Automation Capabilities</h2>
+                <p style="color: var(--text-secondary); font-size: 1.05rem; margin-bottom: 1.5rem;">
+                    The platform heavily utilizes computer vision and machine learning models to assess solar potential globally.
+                </p>
+                <ul class="highlights">
+                    <li><strong>AI Solar Detection:</strong> Processes satellite imagery to identify existing solar panels, buildings, and open land for available rooftop/ground area.</li>
+                    <li><strong>Solar Suitability Intelligence:</strong> Advanced AI site suitability analysis including slope, orientation, shadow detection, and nearby obstruction detection.</li>
+                    <li><strong>Resource Analysis:</strong> Predicts solar irradiance, weather patterns, grid proximity, and road accessibility to enhance planning intelligence.</li>
+                    <li><strong>Site Prioritization Engine:</strong> Ranks potential sites based on technical, financial, environmental, and social impact scores.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Core Features Split -->
+        <section style="padding: 2rem 0 6rem;">
+            <h2 class="section-title text-center" style="margin-bottom: 3rem;">Core <span>Features</span></h2>
+            <div class="feature-grid">
+                
+                <!-- Admin Module -->
+                <div class="feature-card glass-card">
+                    <h3>📊 Verified Planning</h3>
+                    <ul>
+                        <li><strong>Ground Validation:</strong> Site verification with photos, observations, and technical feasibility confirmation.</li>
+                        <li><strong>Implementation Roadmap:</strong> Verified implementation reports prioritizing the most viable sites for execution.</li>
+                        <li><strong>Data-Driven Decisions:</strong> Enables transparent, evidence-based investment decisions using AI-generated planning reports.</li>
+                    </ul>
+                </div>
+
+                <!-- Employee Module -->
+                <div class="feature-card glass-card">
+                    <h3>💼 Economic & Technical Analysis</h3>
+                    <ul>
+                        <li><strong>Economic Projections:</strong> Estimates CAPEX, OPEX, electricity savings, ROI, and exact payback periods.</li>
+                        <li><strong>Technical Potential:</strong> Calculates installable area, possible capacity in kW/MW, and annual energy generation.</li>
+                        <li><strong>Impact Tracking:</strong> Impact dashboard monitoring MW identified, MW installed, savings, and CO₂ avoided.</li>
+                    </ul>
+                </div>
+
+                <!-- Technical Architecture -->
+                <div class="feature-card glass-card">
+                    <h3>📈 Expected Outcomes</h3>
+                    <ul>
+                        <li><strong>Government Goals:</strong> Prioritize high-impact projects to support India's 500 GW non-fossil capacity target by 2030.</li>
+                        <li><strong>EPC Efficiency:</strong> Reduce preliminary planning effort and accelerate project execution with cluster planning.</li>
+                        <li><strong>Environmental Impact:</strong> Promote solar adoption across schools, hospitals, and infrastructure to contribute to Net Zero 2070.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mehvish Shaikh. Built with pure code & neon dreams.</p>
+    </footer>
+
+    <!-- Floating Connect Icon -->
+    <a href="https://www.linkedin.com/in/mehvish-shaikh-8a0571281/" target="_blank" class="floating-connect" title="Let's Connect on LinkedIn">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+        </svg>
+        <span class="connect-text">Let's Connect!</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

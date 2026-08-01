@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Mock Interview Platform | Mehvish Shaikh</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-hero {
+            padding-top: 8rem;
+            padding-bottom: 4rem;
+            text-align: center;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--cyan);
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: transform 0.3s ease;
+        }
+        .back-link:hover {
+            transform: translateX(-5px);
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+        }
+        .tech-stack {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        .tech-stack span {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--glass-border);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: #fff;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .feature-card h3 {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            color: var(--cyan);
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+        .feature-card ul {
+            list-style: none;
+        }
+        .feature-card li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+        .feature-card li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: var(--violet);
+            font-size: 1.2rem;
+            line-height: 1;
+        }
+        .highlight-box {
+            border: 1px solid var(--pink);
+            background: rgba(255, 0, 127, 0.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <div class="blob blob-cyan"></div>
+    <div class="blob blob-violet"></div>
+    <div class="blob blob-pink"></div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Mehvish <span>Shaikh</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Project Hero -->
+        <section class="project-hero">
+            <a href="index.html" class="back-link">← Back to Portfolio</a>
+            <h1 class="giant-heading">AI-Powered <br><span class="text-gradient">Mock Interview Web App</span></h1>
+            <p class="hero-description mx-auto" style="margin: 0 auto;">
+                An all-in-one interview preparation platform engineered to help job seekers practice with AI avatars, generate career roadmaps, and perfect their delivery.
+            </p>
+            <div class="tech-stack">
+                <span>Flask (Python)</span>
+                <span>Gemini API</span>
+                <span>OpenAI Whisper</span>
+                <span>D-ID Talk API</span>
+                <span>Web Speech API</span>
+                <span>Graphviz</span>
+            </div>
+        </section>
+
+        <!-- Project Overview -->
+        <section style="padding: 2rem 0;">
+            <div class="glass-card">
+                <h2 style="color: var(--violet); margin-bottom: 1rem; font-size: 2rem;">📋 Project Overview</h2>
+                <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                    WEB-INTER-PREP is a comprehensive career platform that goes beyond generic mock interviews. It combines live AI voice sessions, highly personalized career roadmap generation, and deep performance analytics. From uploading a resume to getting a custom learning path, this app acts as a highly intelligent, 24/7 technical recruiter and career coach.
+                </p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 1rem;">
+                    <div style="background: rgba(231, 74, 59, 0.05); border-left: 4px solid var(--danger); padding: 1.5rem; border-radius: 0 10px 10px 0;">
+                        <h4 style="color: var(--danger); margin-bottom: 0.8rem; font-size: 1.2rem;">🔴 The Problem</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Job seekers lack access to realistic, pressure-tested interview practice and objective feedback on both their technical answers and non-verbal delivery (posture, eye contact, pacing).</p>
+                    </div>
+                    <div style="background: rgba(28, 200, 138, 0.05); border-left: 4px solid var(--success); padding: 1.5rem; border-radius: 0 10px 10px 0;">
+                        <h4 style="color: var(--success); margin-bottom: 0.8rem; font-size: 1.2rem;">🟢 The Solution</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">Built an immersive web platform utilizing an AI Avatar and real-time video/posture analysis to simulate live interviews, coupled with NLP-driven grammar correction and automated career roadmap generation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Avatar & Video Analysis (Recruiter Highlight) -->
+        <section style="padding: 2rem 0;">
+            <div class="glass-card highlight-box">
+                <h2 style="color: var(--pink); margin-bottom: 1rem; font-size: 2rem;">🎙️ Real-time Avatar & Video Analysis</h2>
+                <p style="color: var(--text-secondary); font-size: 1.05rem; margin-bottom: 1.5rem;">
+                    The core engineering challenge was bridging high-fidelity AI avatars with real-time browser streams to analyze non-verbal communication.
+                </p>
+                <ul class="highlights">
+                    <li><strong>Lifelike AI Interviewer:</strong> Uses the D-ID Talk API to render a realistic video/audio interviewer responding dynamically to user answers.</li>
+                    <li><strong>Posture & Delivery Tracking:</strong> Client tooling estimates head pose stability, eye contact, pauses, filler words, and speaking rate to provide objective feedback.</li>
+                    <li><strong>Robust Speech-to-Text:</strong> Utilizes the browser Web Speech API for low-latency transcription, with an OpenAI Whisper fallback for challenging audio.</li>
+                    <li><strong>Deep Contextual Scoring:</strong> Fuses non-verbal delivery metrics with Gemini's NLP answer evaluation into a single, actionable improvement report.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Core Features Split -->
+        <section style="padding: 2rem 0 6rem;">
+            <h2 class="section-title text-center" style="margin-bottom: 3rem;">Core <span>Features</span></h2>
+            <div class="feature-grid">
+                
+                <!-- Preparation & Roadmap -->
+                <div class="feature-card glass-card">
+                    <h3>🗺️ Personalized Roadmaps</h3>
+                    <ul>
+                        <li><strong>Resume Parsing:</strong> Utilizes PyPDF2 and PyMuPDF to extract candidate profiles and dynamically suggest mock interview vectors.</li>
+                        <li><strong>Graphviz Generation:</strong> Automatically builds and visualizes interactive career flowcharts based on targeted job roles.</li>
+                        <li><strong>Company-Specific Prep:</strong> Specialized prep tracks configured for FAANG/top-tier company standards and common technical questions.</li>
+                    </ul>
+                </div>
+
+                <!-- Live Interview Experience -->
+                <div class="feature-card glass-card">
+                    <h3>💬 Live Interview Sessions</h3>
+                    <ul>
+                        <li><strong>Voice-Powered Flow:</strong> Entirely conversational interface. Candidates speak answers naturally without typing.</li>
+                        <li><strong>Grammar & Language AI:</strong> Secondary NLP pipeline corrects grammar, structure, and professional vocabulary.</li>
+                        <li><strong>Pronunciation Practice:</strong> High-quality text-to-speech engine helps users practice technical terminology.</li>
+                    </ul>
+                </div>
+
+                <!-- Analytics & Dashboard -->
+                <div class="feature-card glass-card">
+                    <h3>📊 Data & Analytics</h3>
+                    <ul>
+                        <li><strong>Interview Tracking System:</strong> Keep track of upcoming, completed, and offered interviews directly in the dashboard.</li>
+                        <li><strong>Progress Metrics:</strong> View quantitative improvement over multiple sessions through visual statistics.</li>
+                        <li><strong>Session Recording:</strong> MediaRecorder API securely saves session video (with consent) via Flask endpoints for self-review.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mehvish Shaikh. Built with pure code & neon dreams.</p>
+    </footer>
+
+    <!-- Floating Connect Icon -->
+    <a href="https://www.linkedin.com/in/mehvish-shaikh-8a0571281/" target="_blank" class="floating-connect" title="Let's Connect on LinkedIn">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+        </svg>
+        <span class="connect-text">Let's Connect!</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
